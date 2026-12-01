@@ -32,5 +32,8 @@
             "matchUpdateTypes": ["patch", "minor", "major"],
             "matchPackageNames": ["/typedoc/"]
         }
-    ]
+    ],
+    "lockFileMaintenance": {
+        "enabled": true
+    }
 }
